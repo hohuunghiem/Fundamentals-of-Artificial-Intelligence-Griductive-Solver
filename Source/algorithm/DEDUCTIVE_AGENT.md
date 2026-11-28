@@ -34,36 +34,10 @@ Known data issue: `demo_4x4.json` is MULTIPLE under the complete clue set
 alone. Its initial revealed verdict disambiguates gameplay, so Auto Solve
 still succeeds. The other eight bundled puzzles have UNIQUE complete clues.
 
-This branch only changes requirement 4.4: agent, offline validator, its tests
-and this document. Encoder (4.2), DPLL (4.3), shared models, engine, controller,
-GUI, puzzle data and experiment runner are unchanged.
-
-Integration requires the existing contracts:
-
-- `encoder.encode(public_state) -> EncodedKB` with deterministic row-major
-  `cell_to_var`, CNF `clauses` and `num_vars`.
-- `dpll.solve(clauses, num_vars) -> SATResult` with SAT/UNSAT, a complete
-  assignment for SAT, and `SATStats` (runtime in milliseconds).
-
-Encoder and DPLL are currently placeholders in develop. The 4.4 contract
-tests mock these dependencies; they do not establish end-to-end correctness.
-The previously observed nine successful playthroughs and demo uniqueness
-issue were obtained with temporary implementations, which were removed to
-preserve the other team members' scope. Recheck them after integration.
-
-Run from `Source/`:
+The encoder, DPLL solver, agent and validator are integrated in the current
+source tree. Project setup and launch instructions are in `../README.md`.
+Run the complete test suite from `Source/`:
 
 ```console
 python -m unittest discover -s tests -v
-python main.py --headless-smoke
-python main.py
 ```
-
-While waiting for 4.2/4.3, run only the independent 4.4 contract tests:
-
-```console
-python -m unittest tests.test_deduction -v
-```
-
-Full integration tests and gameplay will raise NotImplementedError until
-the owners complete encoder and DPLL. No fallback solver is included.

@@ -5,12 +5,13 @@
 toán DPLL và Logic Agent. Người chơi và tác tử dùng cùng quy tắc mở thẻ:
 kết luận phải suy ra được từ manh mối và trạng thái đã công bố tại lượt
 đó. Giao diện hỗ trợ chơi thủ công, gợi ý và giải tự động. Bộ kiểm định
-xác nhận cả tính duy nhất của nghiệm khi dùng toàn bộ manh mối lẫn khả
-năng mở thẻ tuần tự theo luật chơi.
+đánh giá tính duy nhất khi dùng toàn bộ manh mối và khả năng mở thẻ tuần
+tự theo luật chơi.
 
-Trong bộ dữ liệu thực nghiệm đã lưu, cả chín màn đều có nghiệm duy nhất
-và Agent hoàn tất cả 45 lượt giải. Thời gian giải trung bình theo kích
-thước $3\times3$, $4\times4$ và $5\times5$ lần lượt là 9,12 ms, 28,23 ms
+Trong bộ dữ liệu thực nghiệm, tám trong chín màn có nghiệm duy nhất;
+demo 4×4 có nhiều nghiệm do manh mối không xác định trạng thái A1. Agent
+vẫn hoàn tất cả 45 lượt giải từ trạng thái mở đầu đã cho. Thời gian giải
+trung bình theo kích thước $3\times3$, $4\times4$ và $5\times5$ lần lượt là 9,12 ms, 28,23 ms
 và 115,78 ms. Các phép đo này mô tả bộ màn và cấu hình chạy thực nghiệm.
 
 \subsection{Hạn chế}

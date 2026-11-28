@@ -54,7 +54,9 @@ lỗi hoặc vượt thời gian được ghi riêng trong kết quả thực ng
 \subsection{Phân tích kết quả}
 Nhóm chạy 9 màn chơi, mỗi màn 5 lần. Agent giải thành công cả 45 lượt,
 không có lỗi hoặc lượt nào vượt giới hạn 30 giây. Khi kiểm tra toàn bộ
-manh mối, cả 9 màn đều có nghiệm duy nhất.
+manh mối, 8 màn có nghiệm duy nhất; riêng
+\texttt{demo\_4x4\_fact\_chain} có nhiều nghiệm vì manh mối không ràng buộc
+trạng thái A1. Màn này vẫn được giải trong cả 5 lượt khi A1 đã mở sẵn.
 
 Trên bộ màn đã thử, thời gian giải trung bình của bàn $3\times3$,
 $4\times4$ và $5\times5$ lần lượt là 9,12 ms, 28,23 ms và 115,78 ms.
@@ -70,18 +72,18 @@ hưởng đến tổng thời gian. Trên bàn $5\times5$, hai màn medium đề
 thẻ chỉ đếm các nước thành công, còn số truy vấn SAT phản ánh cả công
 việc kiểm tra các ô được xét trong quá trình tìm nước đi.
 \subsection{Trường hợp đặc biệt và hạn chế}
-Ở màn \texttt{demo\_4x4\_fact\_chain}, toàn bộ manh mối xác định
-một nghiệm duy nhất (\texttt{UNIQUE}). Từ một thẻ mở ban đầu, agent
-suy ra trạng thái của 15 thẻ còn lại và giải xong cả 5 lượt, với
-thời gian trung bình 17,42 ms.
+Ở màn \texttt{demo\_4x4\_fact\_chain}, toàn bộ manh mối cho nhiều nghiệm
+(\texttt{MULTIPLE}) vì không xác định trạng thái A1. Trạng thái A1 được
+công bố ngay từ đầu nên agent suy ra trạng thái của 15 thẻ còn lại và
+giải xong cả 5 lượt, với thời gian trung bình 17,42 ms.
 
 Trong 45 lượt giải, DPLL ghi nhận 0 lần quay lui. Mỗi kích thước
 bàn chỉ có ba màn thử, nên cần bổ sung các màn buộc DPLL phải quay
 lui để đánh giá chi phí tìm kiếm trong những trường hợp khó hơn.
 
-Kết quả \texttt{UNIQUE} của màn mẫu được xác định bằng toàn bộ manh mối,
-còn kết quả giải thành công được ghi nhận từ trạng thái chỉ mở sẵn A1.
-Hai kết quả kiểm chứng hai thuộc tính riêng của màn chơi. Bộ dữ liệu
+Kết quả \texttt{MULTIPLE} được xác định bằng toàn bộ manh mối, còn kết quả
+giải thành công được ghi nhận từ trạng thái có A1 mở sẵn. Hai kết quả kiểm
+chứng hai thuộc tính riêng của màn chơi. Bộ dữ liệu
 thực nghiệm hiện tại gồm các màn đã giải được, nên các phép đo này
 chưa mô tả hành vi của Agent khi gặp một màn hợp lệ nhưng thiếu dữ
 kiện công khai để đi tiếp.
