@@ -30,9 +30,8 @@ hidden solution; a mismatch raises ValueError. Progressive validation uses
 GameEngine and only public snapshots, returning status, steps, trace and
 final public state. Unique full clues do not guarantee progressive solvability.
 
-Known data issue: `demo_4x4.json` is MULTIPLE under the complete clue set
-alone. Its initial revealed verdict disambiguates gameplay, so Auto Solve
-still succeeds. The other eight bundled puzzles have UNIQUE complete clues.
+All nine bundled puzzles have a unique solution under their complete clue sets.
+The 4x4 demo also solves progressively from its initially revealed card.
 
 The encoder, DPLL solver, agent and validator are integrated in the current
 source tree. Project setup and launch instructions are in `../README.md`.
