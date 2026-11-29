@@ -21,7 +21,7 @@
             "propagations": 273,
             "backtracks": 0,
             "deduction_steps": 8,
-            "runtime_ms": 6.433200000060424,
+            "runtime_ms": 7.959400999993704,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -40,7 +40,7 @@
             "propagations": 273,
             "backtracks": 0,
             "deduction_steps": 8,
-            "runtime_ms": 5.6861000000481,
+            "runtime_ms": 8.346801000016058,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -59,7 +59,7 @@
             "propagations": 273,
             "backtracks": 0,
             "deduction_steps": 8,
-            "runtime_ms": 5.796499999974003,
+            "runtime_ms": 7.2926999999936015,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -78,7 +78,7 @@
             "propagations": 273,
             "backtracks": 0,
             "deduction_steps": 8,
-            "runtime_ms": 5.980499999964195,
+            "runtime_ms": 8.360799999991286,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -97,7 +97,7 @@
             "propagations": 273,
             "backtracks": 0,
             "deduction_steps": 8,
-            "runtime_ms": 5.633200000033867,
+            "runtime_ms": 9.138301000007232,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -116,7 +116,7 @@
             "propagations": 826,
             "backtracks": 0,
             "deduction_steps": 15,
-            "runtime_ms": 17.101900000056958,
+            "runtime_ms": 23.70870200002173,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -135,7 +135,7 @@
             "propagations": 826,
             "backtracks": 0,
             "deduction_steps": 15,
-            "runtime_ms": 17.440000000078726,
+            "runtime_ms": 24.515801999996256,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -154,7 +154,7 @@
             "propagations": 826,
             "backtracks": 0,
             "deduction_steps": 15,
-            "runtime_ms": 17.661900000007336,
+            "runtime_ms": 23.202202999982546,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -173,7 +173,7 @@
             "propagations": 826,
             "backtracks": 0,
             "deduction_steps": 15,
-            "runtime_ms": 17.631999999935033,
+            "runtime_ms": 21.643302000029507,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -192,7 +192,7 @@
             "propagations": 826,
             "backtracks": 0,
             "deduction_steps": 15,
-            "runtime_ms": 17.244399999981397,
+            "runtime_ms": 26.22950199997831,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -211,7 +211,7 @@
             "propagations": 401,
             "backtracks": 0,
             "deduction_steps": 7,
-            "runtime_ms": 9.065800000030322,
+            "runtime_ms": 12.743301000000429,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -230,7 +230,7 @@
             "propagations": 401,
             "backtracks": 0,
             "deduction_steps": 7,
-            "runtime_ms": 8.912499999951251,
+            "runtime_ms": 13.890500999991673,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -249,7 +249,7 @@
             "propagations": 401,
             "backtracks": 0,
             "deduction_steps": 7,
-            "runtime_ms": 8.931200000006356,
+            "runtime_ms": 12.565201000029447,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -268,7 +268,7 @@
             "propagations": 401,
             "backtracks": 0,
             "deduction_steps": 7,
-            "runtime_ms": 9.37639999995099,
+            "runtime_ms": 11.855501000013646,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -287,7 +287,7 @@
             "propagations": 401,
             "backtracks": 0,
             "deduction_steps": 7,
-            "runtime_ms": 8.798800000022311,
+            "runtime_ms": 11.884000999998534,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -306,7 +306,7 @@
             "propagations": 357,
             "backtracks": 0,
             "deduction_steps": 7,
-            "runtime_ms": 8.85290000007899,
+            "runtime_ms": 11.578700999962166,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -325,7 +325,7 @@
             "propagations": 357,
             "backtracks": 0,
             "deduction_steps": 7,
-            "runtime_ms": 8.571899999992638,
+            "runtime_ms": 12.462400999993406,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -344,7 +344,7 @@
             "propagations": 357,
             "backtracks": 0,
             "deduction_steps": 7,
-            "runtime_ms": 8.817500000077416,
+            "runtime_ms": 10.929301000032865,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -363,7 +363,7 @@
             "propagations": 357,
             "backtracks": 0,
             "deduction_steps": 7,
-            "runtime_ms": 23.013199999923017,
+            "runtime_ms": 11.56610099997124,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -382,7 +382,7 @@
             "propagations": 357,
             "backtracks": 0,
             "deduction_steps": 7,
-            "runtime_ms": 12.969399999974485,
+            "runtime_ms": 10.764201000029061,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -401,7 +401,7 @@
             "propagations": 1462,
             "backtracks": 0,
             "deduction_steps": 14,
-            "runtime_ms": 54.168300000014824,
+            "runtime_ms": 58.797506000018984,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -420,7 +420,7 @@
             "propagations": 1462,
             "backtracks": 0,
             "deduction_steps": 14,
-            "runtime_ms": 40.52760000001854,
+            "runtime_ms": 51.19560499997533,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -439,7 +439,7 @@
             "propagations": 1462,
             "backtracks": 0,
             "deduction_steps": 14,
-            "runtime_ms": 35.67090000001372,
+            "runtime_ms": 44.84960399997817,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -458,7 +458,7 @@
             "propagations": 1462,
             "backtracks": 0,
             "deduction_steps": 14,
-            "runtime_ms": 35.56049999997413,
+            "runtime_ms": 45.14610500007166,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -477,7 +477,7 @@
             "propagations": 1462,
             "backtracks": 0,
             "deduction_steps": 14,
-            "runtime_ms": 35.92449999996461,
+            "runtime_ms": 51.396005000015066,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -496,7 +496,7 @@
             "propagations": 1062,
             "backtracks": 0,
             "deduction_steps": 13,
-            "runtime_ms": 26.9329000000198,
+            "runtime_ms": 34.18420299999525,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -515,7 +515,7 @@
             "propagations": 1062,
             "backtracks": 0,
             "deduction_steps": 13,
-            "runtime_ms": 26.508899999953428,
+            "runtime_ms": 33.390603000043484,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -534,7 +534,7 @@
             "propagations": 1062,
             "backtracks": 0,
             "deduction_steps": 13,
-            "runtime_ms": 26.469501000065065,
+            "runtime_ms": 36.29390399999011,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -553,7 +553,7 @@
             "propagations": 1062,
             "backtracks": 0,
             "deduction_steps": 13,
-            "runtime_ms": 26.7002999999022,
+            "runtime_ms": 35.923703000094065,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -572,7 +572,7 @@
             "propagations": 1062,
             "backtracks": 0,
             "deduction_steps": 13,
-            "runtime_ms": 27.881299999990006,
+            "runtime_ms": 42.323804000034215,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -591,7 +591,7 @@
             "propagations": 4279,
             "backtracks": 0,
             "deduction_steps": 23,
-            "runtime_ms": 136.11839899999723,
+            "runtime_ms": 176.21101700001418,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -610,7 +610,7 @@
             "propagations": 4279,
             "backtracks": 0,
             "deduction_steps": 23,
-            "runtime_ms": 134.39139800004796,
+            "runtime_ms": 191.9971180000175,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -629,7 +629,7 @@
             "propagations": 4279,
             "backtracks": 0,
             "deduction_steps": 23,
-            "runtime_ms": 135.518597999976,
+            "runtime_ms": 180.6852169999047,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -648,7 +648,7 @@
             "propagations": 4279,
             "backtracks": 0,
             "deduction_steps": 23,
-            "runtime_ms": 136.10179800002697,
+            "runtime_ms": 193.643126999973,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -667,7 +667,7 @@
             "propagations": 4279,
             "backtracks": 0,
             "deduction_steps": 23,
-            "runtime_ms": 143.79189800001768,
+            "runtime_ms": 179.05683200001477,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -686,7 +686,7 @@
             "propagations": 3047,
             "backtracks": 0,
             "deduction_steps": 22,
-            "runtime_ms": 86.10799899997801,
+            "runtime_ms": 116.11782099998891,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -705,7 +705,7 @@
             "propagations": 3047,
             "backtracks": 0,
             "deduction_steps": 22,
-            "runtime_ms": 88.96319799998764,
+            "runtime_ms": 113.95762000006471,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -724,7 +724,7 @@
             "propagations": 3047,
             "backtracks": 0,
             "deduction_steps": 22,
-            "runtime_ms": 94.42979899995407,
+            "runtime_ms": 114.07702099995731,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -743,7 +743,7 @@
             "propagations": 3047,
             "backtracks": 0,
             "deduction_steps": 22,
-            "runtime_ms": 87.16209799990793,
+            "runtime_ms": 138.57742499999404,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -762,7 +762,7 @@
             "propagations": 3047,
             "backtracks": 0,
             "deduction_steps": 22,
-            "runtime_ms": 84.90709900002003,
+            "runtime_ms": 128.38522300000932,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -781,7 +781,7 @@
             "propagations": 3621,
             "backtracks": 0,
             "deduction_steps": 22,
-            "runtime_ms": 121.0918980000315,
+            "runtime_ms": 173.31983099995796,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -800,7 +800,7 @@
             "propagations": 3621,
             "backtracks": 0,
             "deduction_steps": 22,
-            "runtime_ms": 122.01529800006483,
+            "runtime_ms": 163.75592899998992,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -819,7 +819,7 @@
             "propagations": 3621,
             "backtracks": 0,
             "deduction_steps": 22,
-            "runtime_ms": 123.81749799999398,
+            "runtime_ms": 163.390728999957,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -838,7 +838,7 @@
             "propagations": 3621,
             "backtracks": 0,
             "deduction_steps": 22,
-            "runtime_ms": 119.65179799994985,
+            "runtime_ms": 157.96672800001943,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -857,7 +857,7 @@
             "propagations": 3621,
             "backtracks": 0,
             "deduction_steps": 22,
-            "runtime_ms": 122.68219800000679,
+            "runtime_ms": 178.2869319999918,
             "solvability": "SOLVED",
             "status": "COMPLETED",
             "error": ""
@@ -888,8 +888,8 @@
             "stdev_backtracks": 0.0,
             "avg_deduction_steps": 8,
             "stdev_deduction_steps": 0.0,
-            "avg_runtime_ms": 5.905900000016118,
-            "stdev_runtime_ms": 0.3233636265972309,
+            "avg_runtime_ms": 8.219600600000376,
+            "stdev_runtime_ms": 0.6721190726782066,
             "overall_status": "SUCCESS"
         },
         {
@@ -916,8 +916,8 @@
             "stdev_backtracks": 0.0,
             "avg_deduction_steps": 15,
             "stdev_deduction_steps": 0.0,
-            "avg_runtime_ms": 17.41604000001189,
-            "stdev_runtime_ms": 0.24279835870013608,
+            "avg_runtime_ms": 23.85990220000167,
+            "stdev_runtime_ms": 1.689227186051263,
             "overall_status": "SUCCESS"
         },
         {
@@ -944,8 +944,8 @@
             "stdev_backtracks": 0.0,
             "avg_deduction_steps": 7,
             "stdev_deduction_steps": 0.0,
-            "avg_runtime_ms": 9.016939999992246,
-            "stdev_runtime_ms": 0.22217274358429304,
+            "avg_runtime_ms": 12.587701000006746,
+            "stdev_runtime_ms": 0.829655949770625,
             "overall_status": "SUCCESS"
         },
         {
@@ -972,8 +972,8 @@
             "stdev_backtracks": 0.0,
             "avg_deduction_steps": 7,
             "stdev_deduction_steps": 0.0,
-            "avg_runtime_ms": 12.44498000000931,
-            "stdev_runtime_ms": 6.185157412412274,
+            "avg_runtime_ms": 11.460140999997748,
+            "stdev_runtime_ms": 0.6700620665088375,
             "overall_status": "SUCCESS"
         },
         {
@@ -1000,8 +1000,8 @@
             "stdev_backtracks": 0.0,
             "avg_deduction_steps": 14,
             "stdev_deduction_steps": 0.0,
-            "avg_runtime_ms": 40.37035999999716,
-            "stdev_runtime_ms": 7.990513458358755,
+            "avg_runtime_ms": 50.27696500001184,
+            "stdev_runtime_ms": 5.7113426763681305,
             "overall_status": "SUCCESS"
         },
         {
@@ -1028,8 +1028,8 @@
             "stdev_backtracks": 0.0,
             "avg_deduction_steps": 13,
             "stdev_deduction_steps": 0.0,
-            "avg_runtime_ms": 26.8985801999861,
-            "stdev_runtime_ms": 0.5792647731913618,
+            "avg_runtime_ms": 36.423243400031424,
+            "stdev_runtime_ms": 3.5104520504669727,
             "overall_status": "SUCCESS"
         },
         {
@@ -1056,8 +1056,8 @@
             "stdev_backtracks": 0.0,
             "avg_deduction_steps": 23,
             "stdev_deduction_steps": 0.0,
-            "avg_runtime_ms": 137.18441820001317,
-            "stdev_runtime_ms": 3.759759683675075,
+            "avg_runtime_ms": 184.31866219998483,
+            "stdev_runtime_ms": 7.945549368092543,
             "overall_status": "SUCCESS"
         },
         {
@@ -1084,8 +1084,8 @@
             "stdev_backtracks": 0.0,
             "avg_deduction_steps": 22,
             "stdev_deduction_steps": 0.0,
-            "avg_runtime_ms": 88.31403859996954,
-            "stdev_runtime_ms": 3.7291000421400637,
+            "avg_runtime_ms": 122.22302200000286,
+            "stdev_runtime_ms": 10.924592674494745,
             "overall_status": "SUCCESS"
         },
         {
@@ -1112,8 +1112,8 @@
             "stdev_backtracks": 0.0,
             "avg_deduction_steps": 22,
             "stdev_deduction_steps": 0.0,
-            "avg_runtime_ms": 121.85173800000939,
-            "stdev_runtime_ms": 1.580958640523336,
+            "avg_runtime_ms": 167.34402979998322,
+            "stdev_runtime_ms": 8.244606603025046,
             "overall_status": "SUCCESS"
         }
     ],
@@ -1134,8 +1134,8 @@
             "stdev_backtracks": 0.0,
             "avg_deduction_steps": 7.333333333333333,
             "stdev_deduction_steps": 0.4879500364742666,
-            "avg_runtime_ms": 9.122606666672558,
-            "stdev_runtime_ms": 4.31461839784568
+            "avg_runtime_ms": 10.755814200001623,
+            "stdev_runtime_ms": 2.0314939863764616
         },
         {
             "size": 4,
@@ -1153,8 +1153,8 @@
             "stdev_backtracks": 0.0,
             "avg_deduction_steps": 14,
             "stdev_deduction_steps": 0.8451542547285166,
-            "avg_runtime_ms": 28.228326733331716,
-            "stdev_runtime_ms": 10.648557671182637
+            "avg_runtime_ms": 36.85337020001498,
+            "stdev_runtime_ms": 11.763215590609413
         },
         {
             "size": 5,
@@ -1172,8 +1172,8 @@
             "stdev_backtracks": 0.0,
             "avg_deduction_steps": 22.333333333333332,
             "stdev_deduction_steps": 0.4879500364742666,
-            "avg_runtime_ms": 115.78339826666404,
-            "stdev_runtime_ms": 21.32928277196622
+            "avg_runtime_ms": 157.96190466665698,
+            "stdev_runtime_ms": 28.412348222656316
         }
     ]
 }

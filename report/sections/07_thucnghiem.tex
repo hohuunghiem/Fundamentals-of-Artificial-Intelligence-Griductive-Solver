@@ -57,12 +57,12 @@ không có lỗi hoặc lượt nào vượt giới hạn 30 giây. Khi kiểm t
 manh mối, cả 9 màn đều có nghiệm duy nhất.
 
 Trên bộ màn đã thử, thời gian giải trung bình của bàn $3\times3$,
-$4\times4$ và $5\times5$ lần lượt là 9,12 ms, 28,23 ms và 115,78 ms.
+$4\times4$ và $5\times5$ lần lượt là 10,76 ms, 36,85 ms và 157,96 ms.
 Số lần gọi SAT trung bình tương ứng là 53,67, 107,00 và 226,33.
 
 Ở cùng kích thước $4\times4$, màn hard có 88 mệnh đề CNF và cần
 143 lần gọi SAT, trong khi màn medium có 118 mệnh đề và chỉ cần 87 lần gọi.
-Màn hard mất trung bình 40,37 ms, so với 26,90 ms của màn medium.
+Màn hard mất trung bình 50,28 ms, so với 36,42 ms của màn medium.
 Ví dụ này cho thấy số mệnh đề CNF riêng lẻ chưa đủ để dự đoán thời gian
 giải. Số lượt kiểm tra từng ô và chi phí xử lý mỗi truy vấn cũng ảnh
 hưởng đến tổng thời gian. Trên bàn $5\times5$, hai màn medium đều cần
@@ -73,7 +73,7 @@ việc kiểm tra các ô được xét trong quá trình tìm nước đi.
 Ở màn \texttt{demo\_4x4\_fact\_chain}, toàn bộ manh mối xác định
 một nghiệm duy nhất (\texttt{UNIQUE}). Từ một thẻ mở ban đầu, agent
 suy ra trạng thái của 15 thẻ còn lại và giải xong cả 5 lượt, với
-thời gian trung bình 17,42 ms.
+thời gian trung bình 23,86 ms.
 
 Trong 45 lượt giải, DPLL ghi nhận 0 lần quay lui. Mỗi kích thước
 bàn chỉ có ba màn thử, nên cần bổ sung các màn buộc DPLL phải quay
